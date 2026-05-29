@@ -1,0 +1,6 @@
+{
+  "name": "DriveLegal",
+  "description": "A real-time AI-powered legal and traffic law assistant that detects road-specific rules, schools, hospitals, noise restrictions, and legal help nearby across India based on your live GPS coordinates.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
